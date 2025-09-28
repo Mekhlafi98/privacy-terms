@@ -1,0 +1,69 @@
+# GitHub Pages Configuration
+title: Privacy Policy & Terms of Service
+description: Bilingual privacy policy and terms of service pages
+author: Your Name
+email: your.email@example.com
+
+# Site settings
+url: https://Mekhlafi98.github.io
+baseurl: /privacy-terms
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# Collections
+collections:
+  pages:
+    output: true
+    permalink: /:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+# Include
+include:
+  - _redirects
+
+# Sass
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# SEO
+seo:
+  type: Website
+  locale: en_US
+  site_name: Privacy Policy & Terms of Service
+  twitter:
+    creator: "@Mekhlafi98"
+    site: "@Mekhlafi98"
+  facebook:
+    app_id: "your-app-id"
+    publisher: "https://facebook.com/yourpage"
+  default:
+    image: "/assets/images/og-image.jpg"
